@@ -1,0 +1,27 @@
+[gd_scene load_steps=2 format=2]
+
+[ext_resource path="res://musica y sonidos/musica/Jump in Orbit.ogg" type="AudioStream" id=1]
+
+[node name="Node2D" type="Node2D"]
+pause_mode = 2
+
+[node name="sfx_click" type="AudioStreamPlayer" parent="."]
+volume_db = -9.905
+bus = "sfx"
+
+[node name="sfx_puerta" type="AudioStreamPlayer" parent="."]
+volume_db = -35.0
+pitch_scale = 0.86
+bus = "sfx"
+
+[node name="sfx_player" type="AudioStreamPlayer" parent="."]
+volume_db = -43.0
+bus = "sfx"
+
+[node name="sfx_objets" type="AudioStreamPlayer" parent="."]
+volume_db = -31.0
+
+[node name="melodia" type="AudioStreamPlayer" parent="."]
+stream = ExtResource( 1 )
+volume_db = -11.144
+autoplay = true

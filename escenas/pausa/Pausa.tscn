@@ -1,0 +1,127 @@
+[gd_scene load_steps=17 format=2]
+
+[ext_resource path="res://Fonts/Digits_3.ttf" type="DynamicFontData" id=1]
+[ext_resource path="res://Fonts/Kapel.ttf" type="DynamicFontData" id=2]
+[ext_resource path="res://scripts/pause/Pausa.gd" type="Script" id=3]
+
+[sub_resource type="DynamicFont" id=14]
+size = 220
+outline_size = 3
+font_data = ExtResource( 2 )
+
+[sub_resource type="DynamicFont" id=1]
+size = 35
+font_data = ExtResource( 1 )
+
+[sub_resource type="StyleBoxEmpty" id=15]
+
+[sub_resource type="StyleBoxEmpty" id=16]
+
+[sub_resource type="StyleBoxEmpty" id=17]
+
+[sub_resource type="StyleBoxEmpty" id=18]
+
+[sub_resource type="StyleBoxEmpty" id=19]
+
+[sub_resource type="DynamicFont" id=3]
+size = 35
+font_data = ExtResource( 1 )
+
+[sub_resource type="StyleBoxEmpty" id=9]
+
+[sub_resource type="StyleBoxEmpty" id=10]
+
+[sub_resource type="StyleBoxEmpty" id=11]
+
+[sub_resource type="StyleBoxEmpty" id=12]
+
+[sub_resource type="StyleBoxEmpty" id=13]
+
+[node name="Control" type="Control"]
+pause_mode = 2
+anchor_right = 1.0
+anchor_bottom = 1.0
+script = ExtResource( 3 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+color = Color( 0.0392157, 0.0352941, 0.176471, 0.392157 )
+__meta__ = {
+"_edit_lock_": true
+}
+
+[node name="HBoxContainer" type="HBoxContainer" parent="CanvasLayer"]
+anchor_left = 0.5
+anchor_right = 0.5
+margin_left = -261.0
+margin_top = 40.0
+margin_right = 261.0
+margin_bottom = 247.0
+__meta__ = {
+"_edit_group_": true,
+"_edit_use_anchors_": false
+}
+
+[node name="Label" type="Label" parent="CanvasLayer/HBoxContainer"]
+margin_right = 522.0
+margin_bottom = 207.0
+custom_colors/font_color = Color( 0.556863, 0.658824, 0.870588, 1 )
+custom_fonts/font = SubResource( 14 )
+text = "Pause"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -92.0
+margin_top = 8.0
+margin_right = 74.0
+margin_bottom = 202.0
+rect_scale = Vector2( 1.2, 1.2 )
+__meta__ = {
+"_edit_group_": true,
+"_edit_use_anchors_": false
+}
+
+[node name="resume" type="Button" parent="CanvasLayer/VBoxContainer"]
+margin_right = 165.0
+margin_bottom = 60.0
+mouse_default_cursor_shape = 2
+custom_colors/font_color = Color( 0.658824, 0.737255, 0.905882, 1 )
+custom_colors/font_color_hover = Color( 0.870588, 0.890196, 0.933333, 1 )
+custom_colors/font_color_pressed = Color( 0.192157, 0.219608, 0.27451, 1 )
+custom_fonts/font = SubResource( 1 )
+custom_styles/hover = SubResource( 15 )
+custom_styles/pressed = SubResource( 16 )
+custom_styles/focus = SubResource( 17 )
+custom_styles/disabled = SubResource( 18 )
+custom_styles/normal = SubResource( 19 )
+text = "Resume"
+flat = true
+
+[node name="exit" type="Button" parent="CanvasLayer/VBoxContainer"]
+margin_top = 64.0
+margin_right = 165.0
+margin_bottom = 124.0
+mouse_default_cursor_shape = 2
+custom_colors/font_color = Color( 0.658824, 0.737255, 0.905882, 1 )
+custom_colors/font_color_hover = Color( 0.870588, 0.890196, 0.933333, 1 )
+custom_colors/font_color_pressed = Color( 0.192157, 0.219608, 0.27451, 1 )
+custom_fonts/font = SubResource( 3 )
+custom_styles/hover = SubResource( 9 )
+custom_styles/pressed = SubResource( 10 )
+custom_styles/focus = SubResource( 11 )
+custom_styles/disabled = SubResource( 12 )
+custom_styles/normal = SubResource( 13 )
+text = "Exit"
+flat = true
+
+[connection signal="pressed" from="CanvasLayer/VBoxContainer/resume" to="." method="_on_resume_pressed"]
+[connection signal="pressed" from="CanvasLayer/VBoxContainer/exit" to="." method="_on_exit_pressed"]

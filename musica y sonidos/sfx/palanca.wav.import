@@ -1,0 +1,21 @@
+[remap]
+
+importer="wav"
+type="AudioStreamSample"
+path="res://.import/palanca.wav-44e7096eb094a5a5cca24febdf96d14a.sample"
+
+[deps]
+
+source_file="res://musica y sonidos/sfx/palanca.wav"
+dest_files=[ "res://.import/palanca.wav-44e7096eb094a5a5cca24febdf96d14a.sample" ]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop=false
+compress/mode=0

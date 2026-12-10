@@ -1,0 +1,36 @@
+[gd_scene load_steps=9 format=2]
+
+[ext_resource path="res://escenas/bg/bg_2.tscn" type="PackedScene" id=1]
+[ext_resource path="res://Tile/Level_Tiles.tres" type="TileSet" id=2]
+[ext_resource path="res://escenas/puas/puas.tscn" type="PackedScene" id=3]
+[ext_resource path="res://escenas/palanca/palanca.tscn" type="PackedScene" id=4]
+[ext_resource path="res://escenas/player/player.tscn" type="PackedScene" id=5]
+[ext_resource path="res://escenas/puerta/puerta.tscn" type="PackedScene" id=6]
+[ext_resource path="res://scripts/niveles/nivel 2.gd" type="Script" id=7]
+[ext_resource path="res://escenas/coin/coin.tscn" type="PackedScene" id=8]
+
+[node name="nivel 2" type="Node2D"]
+script = ExtResource( 7 )
+
+[node name="TileMap" type="TileMap" parent="."]
+tile_set = ExtResource( 2 )
+format = 1
+tile_data = PoolIntArray( 0, -536870903, 0, 1, 1073741825, 0, 2, 1073741825, 0, 3, 1073741825, 0, 4, 1073741825, 0, 5, 1073741825, 0, 6, 1073741825, 0, 7, 1073741825, 0, 8, 1073741825, 0, 9, 1073741825, 0, 10, 1073741825, 0, 11, 1073741825, 0, 12, 1073741825, 0, 13, 1073741825, 0, 14, 1073741825, 0, 15, 1073741825, 0, 16, -1073741815, 0, 65536, -1610612735, 0, 65552, -2147483647, 0, 131072, -1610612735, 0, 131088, -2147483647, 0, 196608, -1610612735, 0, 196624, -2147483647, 0, 262144, -1610612736, 0, 262145, -1610612728, 0, 262146, -1610612729, 0, 262160, -2147483647, 0, 327680, -1610612735, 0, 327685, -2147483642, 0, 327686, -1610612729, 0, 327696, -2147483647, 0, 393216, -1610612735, 0, 393225, 2, 0, 393232, -2147483647, 0, 458752, -1610612735, 0, 458764, 4, 0, 458765, 1, 0, 458766, 1, 0, 458767, 1, 0, 458768, 9, 0, 524288, -1610612735, 0, 524299, 4, 0, 524300, 9, 0, 524301, 3, 0, 524302, 3, 0, 524303, 3, 0, 524304, -1073741821, 0, 589824, -1610612735, 0, 589829, 4, 0, 589830, 1, 0, 589831, 1, 0, 589832, 1, 0, 589833, 536870913, 0, 589834, 536870913, 0, 589835, 9, 0, 589836, 3, 0, 589837, 3, 0, 589838, 3, 0, 589839, 3, 0, 589840, -1073741821, 0, 655360, -1610612727, 0, 655361, 1, 0, 655362, 1, 0, 655363, 1, 0, 655364, 1, 0, 655365, 9, 0, 655366, 536870915, 0, 655367, 536870915, 0, 655368, 536870915, 0, 655369, 3, 0, 655370, 3, 0, 655371, 3, 0, 655372, 3, 0, 655373, 3, 0, 655374, 3, 0, 655375, -1073741821, 0, 655376, -1073741821, 0, 720896, 3, 0, 720897, 3, 0, 720898, 3, 0, 720899, 3, 0, 720900, 3, 0, 720901, 3, 0, 720902, 3, 0, 720903, 3, 0, 720904, 3, 0, 720905, 3, 0, 720906, 3, 0, 720907, 3, 0, 720908, 3, 0, 720909, 3, 0, 720910, 3, 0, 720911, 3, 0, 720912, 3, 0 )
+
+[node name="Area2D" parent="." instance=ExtResource( 3 )]
+position = Vector2( 495, 564 )
+
+[node name="Area2D3" parent="." instance=ExtResource( 4 )]
+position = Vector2( 93, 207 )
+
+[node name="Area2D4" parent="." instance=ExtResource( 6 )]
+position = Vector2( 974, 410 )
+
+[node name="bg_2" parent="." instance=ExtResource( 1 )]
+position = Vector2( -84, 23 )
+
+[node name="Area2D2" parent="." instance=ExtResource( 8 )]
+position = Vector2( 607, 208 )
+
+[node name="player" parent="." instance=ExtResource( 5 )]
+position = Vector2( 95, 618 )

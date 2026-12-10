@@ -1,0 +1,75 @@
+[gd_scene load_steps=9 format=2]
+
+[ext_resource path="res://escenas/bg/bg_2.tscn" type="PackedScene" id=1]
+[ext_resource path="res://escenas/palanca/palanca.tscn" type="PackedScene" id=2]
+[ext_resource path="res://Tile/Level_Tiles.tres" type="TileSet" id=3]
+[ext_resource path="res://escenas/puas/puas.tscn" type="PackedScene" id=4]
+[ext_resource path="res://escenas/puerta/puerta.tscn" type="PackedScene" id=5]
+[ext_resource path="res://escenas/player/player.tscn" type="PackedScene" id=6]
+[ext_resource path="res://escenas/coin/coin.tscn" type="PackedScene" id=7]
+[ext_resource path="res://scripts/niveles/nivel 6.gd" type="Script" id=8]
+
+[node name="Node2D" type="Node2D"]
+script = ExtResource( 8 )
+
+[node name="bg_2" parent="." instance=ExtResource( 1 )]
+
+[node name="TileMap" type="TileMap" parent="."]
+tile_set = ExtResource( 3 )
+format = 1
+tile_data = PoolIntArray( 0, -536870903, 0, 1, 1610612737, 0, 2, 1610612737, 0, 3, 1610612737, 0, 4, 1610612737, 0, 5, 1610612737, 0, 6, 1610612737, 0, 7, 1610612737, 0, 8, 1610612737, 0, 9, 1610612737, 0, 10, 1610612737, 0, 11, 1610612737, 0, 12, 1610612737, 0, 13, 1610612737, 0, 14, 1610612737, 0, 15, 1610612737, 0, 16, -1073741815, 0, 65536, -1610612735, 0, 65552, -1073741823, 0, 131072, -1610612735, 0, 131088, -1073741823, 0, 196608, -536870912, 0, 196609, -536870905, 0, 196615, -2147483642, 0, 196616, -2147483640, 0, 196617, -1610612729, 0, 196623, -1073741817, 0, 196624, -1073741824, 0, 262144, -1610612735, 0, 262147, -2147483642, 0, 262148, -1610612729, 0, 262156, -2147483642, 0, 262157, -1610612729, 0, 262160, -1073741823, 0, 327680, -1610612735, 0, 327696, -1073741823, 0, 393216, -1610612735, 0, 393232, -1073741823, 0, 458752, -1610612735, 0, 458768, -1073741823, 0, 524288, -1610612735, 0, 524292, 4, 0, 524293, 536870917, 0, 524299, 4, 0, 524300, 536870917, 0, 524304, -2147483647, 0, 589824, -1610612735, 0, 589827, 4, 0, 589828, 9, 0, 589829, -536870911, 0, 589832, 6, 0, 589835, -1073741823, 0, 589836, 536870921, 0, 589837, 536870917, 0, 589840, -2147483647, 0, 655360, -1610612727, 0, 655361, 1, 0, 655362, 1, 0, 655363, 9, 0, 655364, 536870915, 0, 655365, -536870911, 0, 655368, 8, 0, 655371, -1073741823, 0, 655372, 536870915, 0, 655373, 536870921, 0, 655374, 1, 0, 655375, 536870913, 0, 655376, 9, 0, 720896, -1610612733, 0, 720897, -1610612733, 0, 720898, -1610612733, 0, 720899, -1610612733, 0, 720900, -1610612733, 0, 720901, 536870921, 0, 720902, 1, 0, 720903, 1, 0, 720904, 0, 0, 720905, 1, 0, 720906, 1, 0, 720907, 9, 0, 720908, -1610612733, 0, 720909, -1610612733, 0, 720910, -1610612733, 0, 720911, -1610612733, 0, 720912, 3, 0 )
+
+[node name="Area2D" parent="." instance=ExtResource( 2 )]
+position = Vector2( 96.0001, 602 )
+
+[node name="Area2D8" parent="." instance=ExtResource( 2 )]
+position = Vector2( 991, 602 )
+
+[node name="Area2D2" parent="." instance=ExtResource( 4 )]
+position = Vector2( 441, 686 )
+scale = Vector2( 1.52, 1.52 )
+
+[node name="Area2D5" parent="." instance=ExtResource( 4 )]
+position = Vector2( 630, 686 )
+scale = Vector2( 1.52, 1.52 )
+
+[node name="Area2D3" parent="." instance=ExtResource( 4 )]
+position = Vector2( 138, 220 )
+rotation = 1.57079
+scale = Vector2( 0.8, 0.8 )
+
+[node name="Area2D9" parent="." instance=ExtResource( 4 )]
+position = Vector2( 952, 229 )
+rotation = 4.71238
+scale = Vector2( 0.8, 0.8 )
+
+[node name="Area2D10" parent="." instance=ExtResource( 4 )]
+position = Vector2( 438, 227 )
+rotation = 4.71238
+scale = Vector2( 0.8, 0.8 )
+
+[node name="Area2D11" parent="." instance=ExtResource( 4 )]
+position = Vector2( 649, 219 )
+rotation = 1.57079
+scale = Vector2( 0.8, 0.8 )
+
+[node name="Area2D4" parent="." instance=ExtResource( 4 )]
+position = Vector2( 925, 630 )
+scale = Vector2( 0.785767, 0.785767 )
+
+[node name="Area2D6" parent="." instance=ExtResource( 4 )]
+position = Vector2( 159, 630 )
+scale = Vector2( 0.785767, 0.785767 )
+
+[node name="Area2D7" parent="." instance=ExtResource( 5 )]
+position = Vector2( 544, 540 )
+scale = Vector2( 1.12, 1.12 )
+
+[node name="Area2D12" parent="." instance=ExtResource( 7 )]
+position = Vector2( 89, 99 )
+
+[node name="Area2D13" parent="." instance=ExtResource( 7 )]
+position = Vector2( 1001, 99 )
+
+[node name="player" parent="." instance=ExtResource( 6 )]
+position = Vector2( 544, 167 )
